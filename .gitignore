@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Test and temporary files
+test-*.js
+test-*.ps1
+setup-db.js
+verify-api-key.js
+list-models.js
+TEST-RESULTS.md
+AI-SETUP.md
+SECURITY-*.md
+GITHUB-CHECKLIST.md
+*.test.js
+*.spec.js
+coverage/
+
+# Database
+*.db
+*.sqlite
+drizzle/

@@ -1,0 +1,138 @@
+@import "./tailwind.css";
+
+/* === Custom Scrollbar === */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D9CFC7 #F9F8F6;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #F9F8F6;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #D9CFC7;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #C9B59C;
+}
+
+.dark *::-webkit-scrollbar-track {
+  background: #1C1B1A;
+}
+
+.dark *::-webkit-scrollbar-thumb {
+  background: #D9CFC7;
+}
+
+/* === Card Hover Effects === */
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08), 0 6px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* === Glass effects === */
+.glass {
+  background: rgba(239, 233, 227, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #D9CFC7;
+}
+
+.glass-dark {
+  background: rgba(38, 36, 34, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(217, 207, 199, 0.15);
+}
+
+/* === Gradient Backgrounds === */
+.bg-ai-gradient {
+  background: linear-gradient(135deg, #F9F8F6 0%, #EFE9E3 50%, #C9B59C 100%);
+}
+
+.bg-ai-gradient-subtle {
+  background: linear-gradient(135deg, 
+    rgba(249, 248, 246, 0.6) 0%, 
+    rgba(239, 233, 227, 0.5) 50%, 
+    rgba(201, 181, 156, 0.35) 100%
+  );
+}
+
+/* === Mesh Gradient Background === */
+.mesh-gradient {
+  background: 
+    radial-gradient(at 20% 20%, rgba(249, 248, 246, 0.8) 0px, transparent 50%),
+    radial-gradient(at 80% 10%, rgba(239, 233, 227, 0.6) 0px, transparent 50%),
+    radial-gradient(at 60% 80%, rgba(201, 181, 156, 0.3) 0px, transparent 50%),
+    radial-gradient(at 10% 60%, rgba(217, 207, 199, 0.4) 0px, transparent 50%);
+}
+
+/* === Hero Background Shapes === */
+.hero-bg-shapes {
+  position: relative;
+}
+
+.hero-bg-shapes::before {
+  content: '';
+  position: absolute;
+  top: -10%;
+  right: -5%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(201, 181, 156, 0.25), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-bg-shapes::after {
+  content: '';
+  position: absolute;
+  bottom: -10%;
+  left: -5%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(239, 233, 227, 0.4), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* === Subtle Float Animation === */
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float-subtle 6s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-subtle 8s ease-in-out infinite;
+}
+
+/* === Logo Style === */
+.logo-road-rage {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
